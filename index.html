@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riga Auto Serviss - Profesionāls Auto Remonts Rīgā</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        header {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #fff;
+            padding: 100px 20px;
+            text-align: center;
+        }
+        header h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            letter-spacing: -1px;
+        }
+        header p {
+            font-size: 1.3rem;
+            font-weight: 300;
+            color: #f39c12;
+        }
+        section {
+            padding: 80px 20px;
+        }
+        h2 {
+            font-size: 2.5rem;
+            margin-bottom: 30px;
+            text-align: center;
+            color: #1a1a2e;
+        }
+        .about {
+            background: #f8f9fa;
+        }
+        .about p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 1.1rem;
+            text-align: center;
+            color: #555;
+            line-height: 1.8;
+        }
+        .services {
+            background: #fff;
+        }
+        .services-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+            margin-top: 50px;
+        }
+        .service-card {
+            flex: 1;
+            min-width: 250px;
+            max-width: 280px;
+            background: #fff;
+            padding: 40px 30px;
+            border-radius: 10px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 20px;
+        }
+        .service-card h3 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+            color: #16213e;
+        }
+        .service-card p {
+            color: #666;
+            font-size: 0.95rem;
+        }
+        footer {
+            background: #1a1a2e;
+            color: #fff;
+            padding: 60px 20px 30px;
+        }
+        .contact-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            justify-content: space-around;
+            margin-bottom: 40px;
+        }
+        .contact-item {
+            text-align: center;
+        }
+        .contact-item h3 {
+            color: #f39c12;
+            margin-bottom: 10px;
+            font-size: 1.2rem;
+        }
+        .contact-item p {
+            font-size: 1rem;
+            color: #ddd;
+        }
+        .footer-bottom {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid #333;
+            color: #888;
+            font-size: 0.9rem;
+        }
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2rem;
+            }
+            header p {
+                font-size: 1.1rem;
+            }
+            h2 {
+                font-size: 2rem;
+            }
+            section {
+                padding: 50px 20px;
+            }
+            .service-card {
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Riga Auto Serviss</h1>
+            <p>Jūsu auto uzticams partneris Rīgā</p>
+        </div>
+    </header>
+
+    <section class="about">
+        <div class="container">
+            <h2>Par Mums</h2>
+            <p>Riga Auto Serviss ir profesionāls autoserviss ar vairāk nekā 15 gadu pieredzi. Mūsu kvalificētie meistari nodrošina visaptverošus auto remonta un apkopes pakalpojumus visām automašīnu markām. Mēs izmantojam jaunākās tehnoloģijas un oriģinālās rezerves daļas, lai garantētu augstāko kvalitāti un jūsu drošību uz ceļa.</p>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="container">
+            <h2>Mūsu Pakalpojumi</h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🔧</div>
+                    <h3>Mehāniskā Remonts</h3>
+                    <p>Dzinēja, transmisijas, bremžu sistēmas un balstiekārtas profesionāls remonts un diagnostika</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">⚡</div>
+                    <h3>Elektrodiagnostika</h3>
+                    <p>Moderna datorizēta diagnostika un elektrisko sistēmu remonts ar jaunāko aprīkojumu</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🛠️</div>
+                    <h3>Tehniskā Apkope</h3>
+                    <p>Regulārā tehniskā apkope, eļļas maiņa, filtru maiņa un sezonālā sagatavošana</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">🎨</div>
+                    <h3>Virsbūves Remonts</h3>
+                    <p>Krāsošanas darbi, stiklinieku pakalpojumi un virsbūves detaļu restaurācija</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <h3>📍 Adrese</h3>
+                    <p>Maskavas iela 240<br>Rīga, LV-1063</p>
+                </div>
+                <div class="contact-item">
+                    <h3>📞 Telefons</h3>
+                    <p>+371 2000 0000<br>Darba dienās: 8:00 - 18:00</p>
+                </div>
+                <div class="contact-item">
+                    <h3>✉️ E-pasts</h3>
+                    <p>info@rigaautoserviss.lv<br>serviss@rigaautoserviss.lv</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Riga Auto Serviss. Visas tiesības aizsargātas.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
